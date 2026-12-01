@@ -1,0 +1,10 @@
+syntax = "proto3";
+package phyllii.im.v1;
+option go_package = "github.com/xjiayi233-debug/phyllii-server/api/im/v1;v1";
+
+service IMService {
+  rpc SendMessage(SendMessageRequest) returns (SendMessageReply);
+}
+
+message SendMessageRequest { string conversation_id = 1; string content = 2; }
+message SendMessageReply { string message_id = 1; }

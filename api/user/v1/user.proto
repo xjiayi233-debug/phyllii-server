@@ -1,0 +1,10 @@
+syntax = "proto3";
+package phyllii.user.v1;
+option go_package = "github.com/xjiayi233-debug/phyllii-server/api/user/v1;v1";
+
+service UserService {
+  rpc GetProfile(GetProfileRequest) returns (GetProfileReply);
+}
+
+message GetProfileRequest { string user_id = 1; }
+message GetProfileReply { string user_id = 1; string display_name = 2; }

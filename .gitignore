@@ -1,0 +1,10 @@
+/bin/
+/dist/
+*.log
+.env
+.idea/
+.vscode/
+
+.gopath/
+.gocache/
+.gomodcache/
